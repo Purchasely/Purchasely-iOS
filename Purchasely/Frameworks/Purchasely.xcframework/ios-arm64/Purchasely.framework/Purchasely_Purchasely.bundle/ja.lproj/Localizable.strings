@@ -117,3 +117,4 @@
 "ply_redemption_alert_button" = "OK";
 "ply_redemption_success_title" = "サブスクリプションを取得しました";
 "ply_redemption_success_body" = "お使いのサブスクリプションがこの端末で有効になりました。";
+"ply_input_next" = "次へ";

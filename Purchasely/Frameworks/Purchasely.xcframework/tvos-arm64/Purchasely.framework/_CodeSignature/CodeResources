@@ -6,35 +6,35 @@
 	<dict>
 		<key>Headers/Purchasely-Swift.h</key>
 		<data>
-		BlOktDLALXC1CubTilj0YsMtngg=
+		uN01eRrQF7fzyGmrrBg2mcrmtjU=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		NYAtvBp/b4pi8oQc0w9M0q0D1RU=
+		+7OVQab6lEvxWqsa0QjF3F+JI/4=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos.abi.json</key>
 		<data>
-		RRdbRzJysuhe3PpTKJcjTZ0U/vE=
+		hMVRxcdUk6AGxB0ILA4a4fzm71A=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos.package.swiftinterface</key>
 		<data>
-		3sxuigdyieDrmria5XI8Vb1c/fw=
+		3sNIGhJImS6ZwpRG776vtf1++sg=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos.private.swiftinterface</key>
 		<data>
-		qntTSeaz1ogPeQ118I9HI5qWMoc=
+		3pvQidXldbs1/b0BWhnH8F+sXNQ=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos.swiftdoc</key>
 		<data>
-		EYCymknH47nfqyYaH1M6eW77jzo=
+		knHmxL94f8BPsARkWTWW6nnyf2Y=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos.swiftinterface</key>
 		<data>
-		qntTSeaz1ogPeQ118I9HI5qWMoc=
+		3pvQidXldbs1/b0BWhnH8F+sXNQ=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos.swiftmodule</key>
 		<data>
-		Np0ClHS1dzeVcWFgn/Y2t5oOLCs=
+		ThNn6+xHrtg4FVT/xWSw/o1j1LQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>Purchasely_Purchasely.bundle/Info.plist</key>
 		<data>
-		quNY3Zs7KDTNmBcvHOBEx02RyoI=
+		X/pYH/tT/A9vsjP9+0bBauFbwiI=
 		</data>
 		<key>Purchasely_Purchasely.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Purchasely_Purchasely.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		jouQR2ilz2nsgFSLkdxAnoEmzSw=
+		qaSCmR5OtC1Apywxce0ymgriXK8=
 		</data>
 		<key>Purchasely_Purchasely.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>Purchasely_Purchasely.bundle/_CodeSignature/CodeResources</key>
 		<data>
-		7tAwlYd1yat46tj3b+U0jusNUFw=
+		JjSws6RXsj3DDZ5WRMuRQSAcaVI=
 		</data>
 		<key>Purchasely_Purchasely.bundle/_CodeSignature/CodeSignature</key>
 		<data>
@@ -68,7 +68,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			uZ6HwijUudKdOy6YGCH6mGphq44=
+			ik1iuuAusFRB7+lx5RkVfJEis7Q=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -77,7 +77,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			nEr1tlhgkqAyauw16JkQ3lKiB84=
+			fgG0hpJonAt72+EH3dA1f7ljMsg=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -86,7 +86,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YRoBF02asxJQ6ATGJRnH9ubss+U=
+			+azUO6e+RjCRGyZ43EWdnPgsxtg=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -95,7 +95,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			uf9zyrQ7Rm1mI03H+NcCISHGQS8=
+			1ApTUv69jLo284LRFfxLgTP86PE=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -104,7 +104,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			mxEUGzc/ap5jQ2WSIw7XKP2GWjw=
+			Cn20Xygeo48oZn3siYSAM4izMVI=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -113,7 +113,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			qtZWGFzUrvoROHrS0ui2+SJfC70=
+			/wRe3zqPud0cF8FQcyOzLpW1mRY=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -122,7 +122,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			72p+5cQ2B8mX55Ccf85FYuVbD24=
+			Lia7Dl2M+2rk7Q0rjMGwfNWpixU=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -131,7 +131,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			hUW1xgpapqaoU70C/x3AP9Ejjj0=
+			svINdHALCshcaPXPqthNCO0ujBw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -140,7 +140,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			slGK17rlnhiDPOcJr4fpZkMoH2k=
+			sjDgFFT4ieoFH29EflnEYI2xujw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -149,7 +149,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			anApfx/1plfpM8qtddtB7FXKVco=
+			LrSeoMJM/TUQgJ0NJlr42X9GM70=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -158,7 +158,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ryATUIBIY3/l0KTO+yDesBIDUL8=
+			V+zez5QFckpt5u9xDyFcbX4K5zo=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -167,7 +167,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			5r8O/WiwQUKUwll2wA6rQ+hwHro=
+			28i3zj9BfuxabRysxBwVNbEdCYo=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -176,7 +176,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			XQd6wGM1BkJkTfXOVY2tN+XshOc=
+			ZsAyKrCdSHh4e2xZqtQIxhVzTUQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -185,7 +185,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Dq7n9A++Cxap8iMnfjDDKljgDX8=
+			l/7uJMOdYapfCxWvzuA0KcYtJvo=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -194,7 +194,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			BtRxU5fGbPjKXW+cFNj7ilf4ET4=
+			kE0w/le09cRVJLpwfElfIlfJ4tc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -203,7 +203,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			H4Rd/shFR/oNmq3FipdWS4fL70Q=
+			SNuIxOW9z3EnfOxMirV05VjxyQg=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -212,7 +212,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Vzg44ubBqgjXdng2qVOZn4kHH3E=
+			WUAMlNcEgiTreUiYfODHrwGqY8Q=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -221,7 +221,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			GXad13pstTv3CyQNK2S3el9iLSY=
+			wv6rHaxYA0c1XYUpCMHOziO+VzY=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -230,7 +230,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			vD7fpJp7c7LmGKh5YHbQZcAgNNo=
+			JT3D4bnX2xtau1ZLBsbbqSzpvq0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -239,7 +239,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			xMX5sQ73stNPtuSRi0PJhaljuVY=
+			KnAOaOHO273q/r/qLqenS28KSgE=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -248,7 +248,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			/ICnS0blB7HZDJDsONgd5LyQDzA=
+			pqpYG3c5s6wxd1a3TxTdkD1lF7k=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -257,7 +257,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			0Yc7/2D8YhbsrFNo76Mu56NuGf0=
+			IDtEl2p7MhATk3/XkK0KgAAs7e8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -266,7 +266,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			eYNHxYhevwsdvfD4km4q0KiEpHM=
+			C0vNbuoIyTMvnoZXs5ulwSWCHhE=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -275,7 +275,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			31N4manluXLNqGSCNTpLuuRhGqI=
+			GemE9tJdErnqbaMm2VFdmV0diiY=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -284,7 +284,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			8RedviD0hFFye7Z1SThEAB/cg9c=
+			8uaF63a7zX19+Q27qOT/dF900lY=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -293,7 +293,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			3OBIbY4KDMOy7h3r1rXSkBhfS40=
+			qgBG6BtW8taeXC9mOsP5+tA0p+g=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -302,14 +302,14 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			mT2Pi3vRmbr4hHUsTrFFHYN7LaE=
+			xbfFgrWXwdq6qs1b0OH4yrHdtkI=
 			</data>
 			<key>optional</key>
 			<true/>
 		</dict>
 		<key>Purchasely_PurchaselytvOS.bundle/Info.plist</key>
 		<data>
-		oqVTXWx/OOigW959fJv2FeCDKAA=
+		puQhAlTHERfmhmTg/gABFi7d4Vk=
 		</data>
 		<key>Purchasely_PurchaselytvOS.bundle/PLYWebViewViewController.nib</key>
 		<data>
@@ -317,7 +317,7 @@
 		</data>
 		<key>Purchasely_PurchaselytvOS.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		yFTD4bmhHm9KJRfA+8WbafXpRlQ=
+		WpRswW4oepvBtS4rgjxU8lO2470=
 		</data>
 		<key>Purchasely_PurchaselytvOS.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -338,49 +338,49 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			O+UHBT+mHHaUaKmu4bdt1DfaJY6V1M27H34o1mRcyCQ=
+			EfyQAar7V6lwU8dMyMXMIwtuDxYckyOvh3JTajdfIkg=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EqZlSYYGrX9YCOeVx1Gz1wI+B72AH2IZ84H5Shm9d6U=
+			CgWJJmM81YIU/IJgg6/2IM9ekqWYw/6BRImlCnskMLM=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GCl8/alAFHZaXBmsF6c8jNW1qW/lTg3H472IOAXG1c4=
+			NXLQZC3pxb7Vq7GtYHb26vRyw4r9+jCW5wU1Zmzbz4A=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a2GstWO8nSDHD3vNemEEv2D0PMG/66k4968ZoDuSu/M=
+			D7A8XCVUEGzAaSuIYdLLa+O2CnoM/2YcLLdX5usTOGg=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jG9gUaosVeOXvgLhTSIP8T3F1GYp2Q419LIW42o2UGM=
+			smakDIZYZwLws2R080b7dyjju7FGgSMTJ7mNjVjlEM8=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a2GstWO8nSDHD3vNemEEv2D0PMG/66k4968ZoDuSu/M=
+			D7A8XCVUEGzAaSuIYdLLa+O2CnoM/2YcLLdX5usTOGg=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			m92gDCo4DPEG4imo/Xb4EMBHh2n2rBQV6LQvMNjR+KE=
+			OVmfjJGEUYhtHdtWFrybEVZ9QCMDjDdJyA1sI5IMjDw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -394,7 +394,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			A9cmRJBzCkK/4VbpAGQkVuwVnjzBYM8Bo8XTmKNl9Pg=
+			rYxHFvtDUX7No9T2kwIIX7rjTHkU3qJhRwPjNhGp1wc=
 			</data>
 		</dict>
 		<key>Purchasely_Purchasely.bundle/PrivacyInfo.xcprivacy</key>
@@ -408,7 +408,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			n4k0p/pgtxLrrr/vPGq8PtTcFA1smHArx8Z5jslNc3o=
+			w3Gml8mdCBeBh0ky0q6i5QUkZRftXe5hR2EfggtHRUs=
 			</data>
 		</dict>
 		<key>Purchasely_Purchasely.bundle/_CodeSignature/CodeRequirements</key>
@@ -422,7 +422,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			z7aiqdyh9xHDRILdTBHM+oQ8hvh6+oqSxQaGhw+sRdU=
+			01u0yuSSgUhestYNP1R7mBKPvfRN4IGYIzZtxcco1vc=
 			</data>
 		</dict>
 		<key>Purchasely_Purchasely.bundle/_CodeSignature/CodeSignature</key>
@@ -436,7 +436,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ELi3aUePjJHy9USjUhygJjKKdwmx1VxkjnUt3zfIkP8=
+			jAAGuA1VZitK0OqKbgSVvMoKmilo1fdvH6WvIk3C90M=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -445,7 +445,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UqLjxGGsJ01j3KQOLzjwFOktXLDDKoOx6SwqT3IVuhM=
+			RbfqWA39EWYV4IBmpS/hvvVI6B+6S0PTF/3FgeFmOyo=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -454,7 +454,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7Lvec5C5r54rYc08FquJTY3XI4TwAlDp6wg2lHT9XyA=
+			NvJToLXQd8mCpwUD3ODcxEshaK9ibzrDUN07kTqrV2s=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -463,7 +463,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yF9T8LddjG5w3Pu9Dgds5N3atF7T1cCoY13pU5pNjao=
+			SkmseZkw8QEx1svWqkgUZxqAsCsovaHP57RR2zU9SO0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -472,7 +472,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UNXE3tFOEDmuK0RHgr/yLTl4KPysWlJwmeZkymawDvE=
+			w5hMyn/d6pxmeRLH3fgObR9yrJiOlQBoejCswwISBx0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -481,7 +481,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CzACI6aNQZpP9UfDcX5XPOTtuF2Lacm6/1TcvZWZmFs=
+			InCWt5pEkfSyVm6LEhHUosVI7LDTVZiVRY0DneY7qM4=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -490,7 +490,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CuqovmNWxMM+nDUpaHN2nbt6fYv5dXdgWjRp9gV6BY4=
+			g2ZxsVeiozyKp7pFkOTVF6nfazxY5wa38kgFbWaOzwg=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -499,7 +499,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vL+oaXz0RW/h1x76mqKd6HNLechIgNRRn6i3rj2Gfbs=
+			K1CcGMRmGvEugGyxkj0tJ9AHb3qEccKA7KG5UDulNx0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -508,7 +508,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0NG0Fs1QwjyeNU1i/JZgBNNXwJHoJnppCdOPZA9Q8ZE=
+			3jsyVIrmYVlKlDdXvO58VmHYdDekTjxnIXz1HZ4/v5o=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -517,7 +517,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wS+UCJYHF/JG3UFikJoIi528DY9+i6Xusf5qQxgUSdc=
+			hkkCaR6SZorK1MQX2EnuS/GgHos4PKzReWrVAGzjOJ0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -526,7 +526,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EEX5841sTJJTF5TpSiOkLc4gaZ11ofzes0KeLaEdWBE=
+			sPtxCFZMHwSe0yaGBWV38iwEuoPK5n2CpCRb/5GEz14=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -535,7 +535,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fRdILeB0IjVQLpYT2kLCX4jln5OzSb3suVMNoRCsBdk=
+			dUz7fqn412xvL70hluHyD9J8Rgg6EqZ/ampzyECaesY=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -544,7 +544,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CnEbF7GVuo7x8GnerC3wPMtxi2cyjemSdtL51aTqc1E=
+			LC1DWJGg7vyobjudPP9ahV6fOgo2TNhm8PAxdpDHPHw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -553,7 +553,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3zf4Gi8gGiPhWkIdDMDAO8JFXGAZ02TVmtAM+OIjat8=
+			Rqzift5YlZulq6nAxQ+LgrUfsnQIt1JmFkFXgAZssuQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -562,7 +562,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gaeeme2ydN42mHDMlp7ejAEc4qSMWlVjcWTzBdh7z1k=
+			KHA4mTYromQqyREwh36H/RQo78lSp4TOgJWL9lUxFSo=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -571,7 +571,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YLZdP9T1DoqWkEo6K7iq67iu11YxMS0Bg0f6jrWwbwc=
+			DrGmc9XNr6SjN/zwKoJsYjfJNvOkt3ExNL9V8Pkdd3s=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -580,7 +580,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			51N85s2zyIyy+mdAxg0HIKYj+qT5RMx3pudBJvVJh1k=
+			FfkiijdIrm69B37PzZ58Fxaq5Q4tKauhCMqKzXRaDgM=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -589,7 +589,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JGt5d6XT43bsPlD4uvegSgls1gkMyVBd7vdTqgXUIrw=
+			DGPCP4zCQavggEW2nAlmybmBYWo0iz82eG+loLtoEKQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -598,7 +598,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qaiS1BZISm6nfFOFvfuuBSyOD7gDYUHOk7PZAZDciQs=
+			9cWveeGOlwjJCdhbSVH1WW8Ki3ush453Ko9e3r5HBWE=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -607,7 +607,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			P8gpHMaCQpq/3BqohzrZoxPSvHVc2zyNY9Ta0z+ZiZU=
+			lNpe9S/xWk6HC7EdHTpqAfJGKgx0BVE0jmIATHK7BlY=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -616,7 +616,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ibl4Zw4HLdi3gEcef4kER7G8MIx5+jq50TLDC4iBD8o=
+			QaERH8NV/F54HFmlBQ/7p/q0fLjH0qnRXL4fdOolpxw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -625,7 +625,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mNSdFA+1bWcW3C6rZTr/Yl6Km0KkxzWXBqVBdKrScus=
+			4DTBBVtAvyjxoVg6jKWx6Pd7VR1Ltt4hh2BV7R2P8LM=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -634,7 +634,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			X1NeQQgF63CmfRlDZmLLYyHvgREqv9zMOTZVbAHOrs8=
+			autIkhO0udaiwACIIeeA0acNHjQLPIUw0JSvetC7PxE=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -643,7 +643,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aB/Y1PRs5R3aamKK372Sh3+KmQC/KgTxytafkc19m7s=
+			DNE2P9ZdljUPTttcK5zUCDWf2z+0AFtROVbeEgzgl5k=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -652,7 +652,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mfLA868OsZJm3zhMq0ZdU1+Dlnr96LEMYcRVnp4v4Dg=
+			mFVpOBdC7Ht2J3StLGISG5y8UriHPbfIZbJMH++2FA0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -661,7 +661,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Goxm2crYbLWAO1tQDyfM5YnrOoPF7f8z3Rb4GBCxgoM=
+			amZaVe0FiB6U6MxA/cy/tL7KWhaPNvR2Z8Sa6BdZP9I=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -670,7 +670,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			C1HPbh57p2lCMrm9NwLFn6wv3c9sQnpxAgN3/EO2aZc=
+			FZz+5Il0LYweQ7Blyeu4XOZmqnETxOIPHrproYENmGo=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -679,7 +679,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ReOwkQBVw0Jz8vqn2cCAvhSlhLbuTZcMX70CDletMZM=
+			fP1x3Gv0MY55l47ApG/jwD7ZzcS9M/HuxYYAVbyjeAc=
 			</data>
 		</dict>
 		<key>Purchasely_PurchaselytvOS.bundle/PLYWebViewViewController.nib</key>
@@ -693,7 +693,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DCUjTJbsRXs2A9s0RynSbfX+hHZo4BIhMGd7OebkhY0=
+			yzP2n7ey8P9ivkaqHnECscRCXyY7zQ0qB8Y7zIOzS6Y=
 			</data>
 		</dict>
 		<key>Purchasely_PurchaselytvOS.bundle/_CodeSignature/CodeRequirements</key>

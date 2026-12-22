@@ -1,10 +1,9 @@
 // swift-interface-format-version: 1.0
 // swift-compiler-version: Apple Swift version 6.3.2 effective-5.10 (swiftlang-6.3.2.1.108 clang-2100.1.1.101)
-// swift-module-flags: -target arm64-apple-tvos13.4-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -module-name Purchasely -package-name purchasely_ios_sources
+// swift-module-flags: -target arm64-apple-tvos13.4-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -module-name Purchasely -package-name ship_merge_step
 // swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.2
 import AVFoundation
 import AVKit
-import Combine
 import CommonCrypto
 import Compression
 import CoreGraphics
@@ -606,6 +605,7 @@ extension Foundation.NSString {
   case triggeringEventName
   case experimentId
   case experimentVariantId
+  case componentName
   public var name: Swift.String {
     get
   }
@@ -639,6 +639,9 @@ extension Foundation.NSString {
   public var rawValue: Swift.Int {
     get
   }
+}
+@objc public protocol PLYFormDelegate {
+  @objc func onFormSubmitted(formId: Swift.String, values: [Swift.String : Any], presentation: (any PLYPresentation)?)
 }
 @objc public enum PLYInterceptResult : Swift.Int {
   case success
@@ -1302,6 +1305,7 @@ extension Purchasely {
   @objc dynamic public class func getSDKVersion() -> Swift.String?
   @objc dynamic public class func setUIHandler(_ uiHandler: (any PLYUIHandler)?)
   @objc dynamic public class func setUserAttributeDelegate(_ userAttributeDelegate: any PLYUserAttributeDelegate)
+  @objc dynamic public class func setFormDelegate(_ formDelegate: (any PLYFormDelegate)?)
   public class func interceptAction(_ action: PLYPresentationAction, handler: @escaping (PLYInterceptorInfo, PLYPresentationActionParameters?) async -> PLYInterceptResult)
   @objc dynamic public class func interceptAction(_ action: PLYPresentationAction, handler: @escaping (PLYInterceptorInfo, PLYPresentationActionParameters?, @escaping (PLYInterceptResult) -> Swift.Void) -> Swift.Void)
   @objc dynamic public class func removeActionInterceptor(_ action: PLYPresentationAction)
@@ -1416,6 +1420,7 @@ extension Purchasely {
     case sendinblueUserEmail
     case iterableUserEmail
     case iterableUserId
+    @available(*, deprecated, message: "Use .pianoVisitorId. Removed in v7.0.")
     case atInternetIdClient
     case mParticleUserId
     case customerioUserId
@@ -1427,6 +1432,7 @@ extension Purchasely {
     case oneSignalExternalId
     case batchCustomUserId
     case oneSignalUserId
+    case pianoVisitorId
     public init?(rawValue: Swift.Int)
     public typealias RawValue = Swift.Int
     public var rawValue: Swift.Int {

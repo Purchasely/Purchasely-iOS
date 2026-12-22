@@ -788,6 +788,9 @@ typedef SWIFT_ENUM(NSInteger, PLYEventProperty, open) {
 /// APPENDED, like <code>redemption</code>.
   PLYEventPropertyExperimentId = 113,
   PLYEventPropertyExperimentVariantId = 114,
+/// The <code>component_name</code> of the select an <code>OPTIONS_VALIDATED</code> is about. A field or switch of a form sends no event.
+/// APPENDED, like <code>redemption</code>.
+  PLYEventPropertyComponentName = 115,
 };
 
 typedef SWIFT_ENUM(NSInteger, PLYEventType, open) {
@@ -802,6 +805,37 @@ typedef SWIFT_ENUM(NSInteger, PLYEventType, open) {
   PLYEventTypeLogin = 8,
   PLYEventTypePhoneSettings = 9,
 };
+
+/// Receives the values of a form when the user submits it.
+/// A form is a <code>select_group</code> whose children are text fields and other selects (a switch is one, a quiz is another).
+/// The Console author gives a form a “Submit form” button. Register the delegate with <code>Purchasely.setFormDelegate(_:)</code>; pass <code>nil</code> to remove it.
+/// The SDK keeps a strong reference to the delegate, as it does for <code>PLYUserAttributeDelegate</code>.
+/// An object that registers itself stays alive until <code>Purchasely.setFormDelegate(nil)</code>.
+SWIFT_PROTOCOL("_TtP10Purchasely15PLYFormDelegate_")
+@protocol PLYFormDelegate
+/// Called once for each tap on a “Submit form” button that passes the checks of the form (required fields,
+/// valid text, a <code>required_option</code> that is selected). It is not called when the form blocks the tap.
+/// The SDK calls it on the main thread, after the user attributes are written and before the next actions of
+/// the button. The fields of a form send no <code>OPTIONS_SELECTED</code> and no <code>OPTIONS_VALIDATED</code> event. A quiz in the
+/// form keeps its events: the SDK does not wait for their delivery.
+/// \param formId The id of the form (the <code>select_group</code>) that the user submitted.
+///
+/// \param values One entry for each field or switch that has a value. The key is the <code>component_name</code> of the
+/// field or select, or its select id when it has no <code>component_name</code>.
+/// A text field gives the trimmed text as <code>String</code>. A blank field, or a field that the user emptied,
+/// gives no key. A field or a choice that its condition hides gives no key. Any other select gives the value of its selected option: a value <code>"true"</code> gives <code>true</code>,
+/// <code>"false"</code> gives <code>false</code> (an Objective-C app reads an <code>NSNumber</code>), and any other value gives a <code>String</code>.
+/// An option with no value gives its option id as a <code>String</code>, also when the id is <code>"true"</code> or <code>"false"</code>.
+/// A select with several answers (a quiz of type <code>multiple</code>) gives a <code>[String]</code> (an <code>NSArray</code> of <code>NSString</code>
+/// in Objective-C): the value of each selected option, or its option id when it has no value, in the order
+/// of the selection. It is an array also when the user selected one option.
+/// A select with no selection gives no key.
+///
+/// \param presentation The screen that sent the form. Every screen can start with the same form id, so use
+/// it to know which screen the values come from.
+///
+- (void)onFormSubmittedWithFormId:(NSString * _Nonnull)formId values:(NSDictionary<NSString *, id> * _Nonnull)values presentation:(id <PLYPresentation> _Nullable)presentation;
+@end
 
 /// Result returned by a per-action interceptor to indicate how the app handled the action.
 typedef SWIFT_ENUM(NSInteger, PLYInterceptResult, open) {
@@ -1020,14 +1054,17 @@ SWIFT_PROTOCOL("_TtP10Purchasely15PLYPresentation_")
 /// can swap it at any time before the event fires.
 @property (nonatomic, copy) void (^ _Nullable onPresented)(id <PLYPresentation> _Nullable, NSError * _Nullable);
 /// Fires when a standard presentation is dismissed with a cancellation
-/// outcome. For app-owned inline content, it asks the app to remove the
-/// content on user close or an SDK close request, including programmatic
-/// close and purchase or restore completion; the SDK does not navigate or
-/// dismiss the app’s host. If a pending inline cancellation is superseded by
-/// purchase or restore, this callback can fire again for the updated outcome,
-/// so make inline removal idempotent. Without this callback, <code>onDismissed</code>
-/// fires at once and the SDK leaves the inline content in place. See
-/// <code>onDismissed</code> for the final outcome after actual removal.
+/// outcome and no recorded purchase or restore, including tap close, swipe
+/// down or hardware back. Linked child navigation defers this callback until
+/// the owning presentation’s terminal dismissal. For app-owned inline
+/// content, it asks the app to remove the content on user close or an SDK
+/// close request, including programmatic close and purchase or restore
+/// completion; the SDK does not navigate or dismiss the app’s host. If a
+/// pending inline cancellation is superseded by purchase or restore, this
+/// callback can fire again for the updated outcome, so make inline removal
+/// idempotent. Without this callback, <code>onDismissed</code> fires at once and the SDK
+/// leaves the inline content in place. See <code>onDismissed</code> for the final
+/// outcome after actual removal.
 @property (nonatomic, copy) void (^ _Nullable onCloseRequested)(void);
 /// Fires once with the final outcome (purchase result + plan). For a
 /// standard presentation, it fires when the SDK closes the presentation.
@@ -1589,6 +1626,9 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _No
 + (NSString * _Nullable)getSDKVersion SWIFT_WARN_UNUSED_RESULT;
 + (void)setUIHandler:(id <PLYUIHandler> _Nullable)uiHandler;
 + (void)setUserAttributeDelegate:(id <PLYUserAttributeDelegate> _Nonnull)userAttributeDelegate;
+/// Sets the delegate that receives the values of a form when the user submits it. Pass <code>nil</code> to remove it.
+/// See <code>PLYFormDelegate</code>.
++ (void)setFormDelegate:(id <PLYFormDelegate> _Nullable)formDelegate;
 /// Register an interceptor for a specific paywall action using a completion handler.
 /// This variant is compatible with Objective-C.
 /// \param action The action to intercept (e.g., <code>.login</code>, <code>.purchase</code>).
@@ -2343,6 +2383,8 @@ typedef SWIFT_ENUM(NSInteger, PLYAttribute, open) {
   PLYAttributeOneSignalExternalId = 19,
   PLYAttributeBatchCustomUserId = 20,
   PLYAttributeOneSignalUserId = 21,
+/// Piano Analytics visitor id. Replaces the deprecated <code>atInternetIdClient</code>.
+  PLYAttributePianoVisitorId = 22,
 };
 
 /// Represents the available theme modes for the SDK’s UI elements.

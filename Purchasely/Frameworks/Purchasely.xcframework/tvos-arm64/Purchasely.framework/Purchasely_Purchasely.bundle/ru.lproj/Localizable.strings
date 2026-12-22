@@ -117,3 +117,4 @@
 "ply_redemption_alert_button" = "ОК";
 "ply_redemption_success_title" = "Подписка восстановлена";
 "ply_redemption_success_body" = "Ваша подписка теперь активна на этом устройстве.";
+"ply_input_next" = "Далее";

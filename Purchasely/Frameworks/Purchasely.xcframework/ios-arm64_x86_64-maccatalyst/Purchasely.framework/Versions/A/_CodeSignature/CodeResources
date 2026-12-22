@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/Info.plist</key>
 		<data>
-		lzSg6A9nLVNZnCF/NAg4yrHD1CA=
+		hOctzVKdO7hwwMHRjAIz1K2WfP0=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -15,91 +15,91 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			P/Rs+HaDpUb1JSUWECydDDAWUE23opz1h+YddLqsxp4=
+			jrZiK6677Jd6wu932N6H0NKfLWsfAd+yx+CH3iroTDo=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-macabi.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VjuRIBzwPRuXfykSgifwmQXF3/AYbL2iEnNTN50cAYY=
+			xHdqf16CcJ4K3a505sLpXPn+r8nNnp51YLbuyKNSxSE=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-macabi.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			D4ZX5P3dqZzQDacpFHSUOa863CS8oSwY5v1q0Gb5kcs=
+			J4I3TLlMQ1Uz3QN+mhCXQKWwANtZBmLuHdvPvSzkLEA=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-macabi.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PTTJYQFcZ9U4vQan78EMd+wGszt6FkzurtKxVx8ucjk=
+			Bc+vVOdsy2Szr5S74PSLF1t0t7lQ5exuW0TLqrUjZC0=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-macabi.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			omV20iI+u11brkiSu1xytHi/4jNYZ9XmFs/bOT/7dTU=
+			cdXh6NLnYZDlsmJj1/AD65KB0ovrj5c1b1zLVrNCfQg=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PTTJYQFcZ9U4vQan78EMd+wGszt6FkzurtKxVx8ucjk=
+			Bc+vVOdsy2Szr5S74PSLF1t0t7lQ5exuW0TLqrUjZC0=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-macabi.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IrPED/lOcrOISoeu08xdDa66G7GD45gzc0jioBV3TVU=
+			ipVYD+YCvkiNUw/7y38Ya2Gn6OqVB2JocZc8m3HmDN0=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-macabi.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VjuRIBzwPRuXfykSgifwmQXF3/AYbL2iEnNTN50cAYY=
+			xHdqf16CcJ4K3a505sLpXPn+r8nNnp51YLbuyKNSxSE=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-macabi.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UgeIIqa8Pa6YjDDdy7vB6dqx0heWcRbnBo0EXDHY3SE=
+			8/n1q5iIxMIzLixPVJnrTR+ysJ8KRsfFezc91Fpk1EA=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-macabi.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			roWQ6DcF/pvTaBApyDTxRDxz5KSW79MIlneDCI4Y85g=
+			jAlX+5f2mPvHViJ0722eGEDSxqemeHOubVxXlibhw8E=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-macabi.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Xqj73FjuzoHQUwHTofN3xH74r5t8IDvDzpp6dO8Q/Zg=
+			i60lKpo41tO3q8wsB4Empcd+HRzO8vpxo2Tw097HmPA=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-macabi.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			roWQ6DcF/pvTaBApyDTxRDxz5KSW79MIlneDCI4Y85g=
+			jAlX+5f2mPvHViJ0722eGEDSxqemeHOubVxXlibhw8E=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-macabi.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			63sDLrtudkFzss/98Ci3JQf/3d+qyBXN8UL9c/J8CAs=
+			cMNLzO7V3lIlBASMint00PsYA451aRkpRY10ocmx+QQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -113,25 +113,25 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			FlDLkkP1rml7MkczwaBI3xT4B2c=
+			hELinZAeMjgnpujo3Pd3TBKZssk=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"1650cb9243f5ae697b324733c1a048df14f80767"</string>
+			<string>cdhash H"8442e29d901e323827a6e8e8dcf7774c1299b2c9"</string>
 		</dict>
 		<key>Purchasely_PurchaselyiOS.bundle</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			vMxQ66ycw64FYWaYG7LcZfxKUcE=
+			ctXKW6ELQ7v0Lacg2t8IV86u/Is=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"bccc50ebac9cc3ae056166981bb2dc65fc4a51c1"</string>
+			<string>cdhash H"72d5ca5ba10b43bbf42da720dadf0857ceaefc8b"</string>
 		</dict>
 		<key>Resources/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7cS1p0ujnYXOTjD/r7c/w/FVJEp9xz377AB7LqpUJi8=
+			pERm5AN98I74IgIlPg485F0Mo6pXBEgUBUp9xzfQUyw=
 			</data>
 		</dict>
 	</dict>
