@@ -10,19 +10,19 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		PfBTGNFW9iy9A9L4lipIWJGD6JU=
+		/ejtMcWfKDwmTHgMJjxOiJTzArM=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		sV0u3Xu6L6/iMfHlTfKQNMgKFGo=
+		+qEgQYz5Lg8YSAGkRj1miODiEu4=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos-simulator.package.swiftinterface</key>
 		<data>
-		We6LsBdYBYrFqwZUqshQGXF7czI=
+		FMcuEp4udGhXeXLGOiDvq5BN/Do=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		RDVwDCAtTB0aeQqmPwsKiQuhIzk=
+		LZ5uwYiMDaOhsdpVGiXXgitLJxs=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<data>
@@ -30,23 +30,23 @@
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		RDVwDCAtTB0aeQqmPwsKiQuhIzk=
+		LZ5uwYiMDaOhsdpVGiXXgitLJxs=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		mFoRxUp8C15RBkSzD64TtjpmBbk=
+		iGwxJOWAghrnyAIo0dH/vgK7oy0=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		sV0u3Xu6L6/iMfHlTfKQNMgKFGo=
+		+qEgQYz5Lg8YSAGkRj1miODiEu4=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-tvos-simulator.package.swiftinterface</key>
 		<data>
-		8hSJXugQfSU+FNAQLEl/12vss84=
+		YakuSf83+o4XA9CCGlFJY9wBN4s=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		4YjysmmqFD9MjybtSSRYK0l8cy8=
+		KTb7az1q8anV2ZKy6g7UGNnScRs=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<data>
@@ -54,11 +54,11 @@
 		</data>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		4YjysmmqFD9MjybtSSRYK0l8cy8=
+		KTb7az1q8anV2ZKy6g7UGNnScRs=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		JnoKDCofpe89iAiv5IQwWjx8i1Y=
+		nPm0OVs8aDfcWW22U/CCKtpTJ+8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>Purchasely_Purchasely.bundle/Info.plist</key>
 		<data>
-		OGHqsxwipr/zwTDSS6XSaVBrQsk=
+		23BBse+IW7F6tMEI53Ql96WmzSg=
 		</data>
 		<key>Purchasely_Purchasely.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -74,7 +74,7 @@
 		</data>
 		<key>Purchasely_Purchasely.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		pc3U61/E4JNGOiQuk2E4jAvZZbI=
+		wqXXYyYB5P/08jfMBnYyPsq7l8g=
 		</data>
 		<key>Purchasely_Purchasely.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -333,7 +333,7 @@
 		</dict>
 		<key>Purchasely_PurchaselytvOS.bundle/Info.plist</key>
 		<data>
-		8hFaO3uxVsMr8pnoPdHbNUi1xSk=
+		qlUEJlXleTplZsMFn28fv0+u2XM=
 		</data>
 		<key>Purchasely_PurchaselytvOS.bundle/PLYWebViewViewController.nib</key>
 		<data>
@@ -341,7 +341,7 @@
 		</data>
 		<key>Purchasely_PurchaselytvOS.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		1hZc6r/X+VfykOZWeXMj7x1dNZI=
+		L7bOcNLiSWgZl5zeUseRiG73hqU=
 		</data>
 		<key>Purchasely_PurchaselytvOS.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -369,21 +369,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lalg+dKGScE6YoSqE9DjG3A38w87KZTCuPtBI3/SH1s=
+			oyYFf8OFwHzswZIDsgef+Q2AHjlwT+WFgB9SQP+Ohi8=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UlnQQX3nuUXyNkLSLhjeYa4w+ReceKj3tQjqAoJf1X4=
+			fkCeWiMsB5Pk4TM3DPxJtU1Zs25aoL8gMzxvyLKOZvI=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/CpvVT0pflZKKzncU6ytOPlitaek22M3rt6Yg2ILrNs=
+			6R+eH9BmAgGLRBlawmuP70bLW/jAsKEbCzOEBX/CHnc=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
@@ -397,35 +397,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/CpvVT0pflZKKzncU6ytOPlitaek22M3rt6Yg2ILrNs=
+			6R+eH9BmAgGLRBlawmuP70bLW/jAsKEbCzOEBX/CHnc=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			govxGlesZU2l9cE0wJHikcyCCHYWf5/hS1l7TexdPdY=
+			cu4uhvt/9moSGUA9Qh0m6PbW4IaBwlegt7YpYMOWKZU=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lalg+dKGScE6YoSqE9DjG3A38w87KZTCuPtBI3/SH1s=
+			oyYFf8OFwHzswZIDsgef+Q2AHjlwT+WFgB9SQP+Ohi8=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-tvos-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2GXrg7jrrfIstbtR45qg08hctyAo8WS/L+mi3qX3hlA=
+			AiuPkSeuVYjux52A/OFg4BXcn81yRoe1gOby6ZP8fow=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tJaNr/gW5rcfyxM2p3QoGx7b225amJD6UbHGjPN72jA=
+			x60N0jy+bB0bj6R9qAIJHQ3oiiuHsU03lRxkMi4oXKw=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
@@ -439,14 +439,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tJaNr/gW5rcfyxM2p3QoGx7b225amJD6UbHGjPN72jA=
+			x60N0jy+bB0bj6R9qAIJHQ3oiiuHsU03lRxkMi4oXKw=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hLDdHxLa+/Jk0gp3G8MqnUM8luhWOv8ojX3/p7pdWVk=
+			fdsGLOmS7ONjEJtmW0+K/NGSJ3c6GIGcyCud3owuYDg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -460,7 +460,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tJ1TdocBsgXqhg9llGz09kfdTrcdVw2t0keU8JYc3Co=
+			SfG63/aDPdODjzgkY27v4HhH7PB2UUIZJyZEb+wtc+s=
 			</data>
 		</dict>
 		<key>Purchasely_Purchasely.bundle/PrivacyInfo.xcprivacy</key>
@@ -474,7 +474,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pM8qmTKnBN0ANTVvi5b9lCUBmYOrHPS39GXUb07ELsI=
+			7qys1E1TAB0QkZWm+99ezL2Ji89KirzHiQh/qYQZkOY=
 			</data>
 		</dict>
 		<key>Purchasely_Purchasely.bundle/_CodeSignature/CodeRequirements</key>
@@ -745,7 +745,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zIUW4O8ee5LmCReCVgsOT7f+EDV5DIdJ7XhXOJ2fYJk=
+			nsV35bsJQ5Eg5HueijuHwjQ0fmBz0wWO6hYdTvUPxeU=
 			</data>
 		</dict>
 		<key>Purchasely_PurchaselytvOS.bundle/PLYWebViewViewController.nib</key>
@@ -759,7 +759,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GRvu2FnjXOkD896i9ar4Bag25RMIAe+vY8Bdvi/Y1xg=
+			SNiEPoKTP5JDCfpv24i1lIRTszpAfCm9TQHTR/Z+l54=
 			</data>
 		</dict>
 		<key>Purchasely_PurchaselytvOS.bundle/_CodeSignature/CodeRequirements</key>

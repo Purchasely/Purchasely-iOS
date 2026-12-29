@@ -10,19 +10,19 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		7E57mO3LofLDXMjXwJhUMulRWSU=
+		qmRfuWNwnfpjdA3gElrzbc2q1+k=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		ktFFmPMdF/9GJCh9Td7VUvSUJP0=
+		bV+yCAK++Gy7x7xj0+AYI7N0He0=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		XeOimqWKD6E5fmgOUkQjO/gtcqo=
+		osMglzmctwZFxwxTimILPyduVt8=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		XlvZm3TkCJF3i3hu0shQ/WEjVBc=
+		bwlKS4rHn+OzulT5zZXFPaGUqiw=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -30,23 +30,23 @@
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		XlvZm3TkCJF3i3hu0shQ/WEjVBc=
+		bwlKS4rHn+OzulT5zZXFPaGUqiw=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		73nlAjhqcRl6X6oyafUQVD8grP8=
+		HztNO5w3bMUyBa/e3Nhc1iDhqo0=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		ktFFmPMdF/9GJCh9Td7VUvSUJP0=
+		bV+yCAK++Gy7x7xj0+AYI7N0He0=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		d/AwaLbmqD31LhZ4iUGhGTr6NE4=
+		9kaJEaA+s6eZyRrXCNpLwZkFIDc=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		+wIA6RS7yBormzNSzJaS6rpKdZg=
+		gkSV6NyYuiYlTQBLaOLwn9mFzeU=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -54,11 +54,11 @@
 		</data>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		+wIA6RS7yBormzNSzJaS6rpKdZg=
+		gkSV6NyYuiYlTQBLaOLwn9mFzeU=
 		</data>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		b/UOZD+eZHLxpsdnCPn9nyisnJ8=
+		clkUBKYAhfVvVHnAh+zKl6cwK98=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>Purchasely_Purchasely.bundle/Info.plist</key>
 		<data>
-		QZof/szjNZbfD+f3aEUTIjQvrn8=
+		HTlZCeIVONLXhyKfUmGXbO1XHcQ=
 		</data>
 		<key>Purchasely_Purchasely.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -74,7 +74,7 @@
 		</data>
 		<key>Purchasely_Purchasely.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		PGemHjY0pMcT9vHqH7Vf/1rDOUs=
+		p1ycOQzEm0aE+0QvivAC+myxdYM=
 		</data>
 		<key>Purchasely_Purchasely.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -337,7 +337,7 @@
 		</data>
 		<key>Purchasely_PurchaselyiOS.bundle/Info.plist</key>
 		<data>
-		knAkFNi5jdPJfusdl1Xxt0Wqi0U=
+		JGQhiyfyXO1mY+nvi8+VfZaLf9M=
 		</data>
 		<key>Purchasely_PurchaselyiOS.bundle/PLYProductViewController.nib</key>
 		<data>
@@ -349,7 +349,7 @@
 		</data>
 		<key>Purchasely_PurchaselyiOS.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		kbG7JoaDospp0sLyy4ZA4AcSu2o=
+		ZXjCNQW0S1PO2G7eUMNCba6GgGA=
 		</data>
 		<key>Purchasely_PurchaselyiOS.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -377,21 +377,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wHqwLa5EOpvcZsbvOh5gIZr03i1NpTE5mgg9/21oLtc=
+			hZOIsMEXfofGiHE20q3CSLALa0gBiWvgOq6orNgQICY=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			am9roc6tnl9Tl5xmx4ZbKP//iIhoMnTOn/OuTpTJx/Q=
+			4e/07m/r9GPIoQmja1qatz9SJUDzCLmm18Z0J8nZizY=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nfvnD5LsaoFG3EAU56BgRO8QKLHre70VDeTQqzz4DsA=
+			eYbBU4pgckVUfT8km8LzOmjU/hgZM2Efm0vJ0mXhr0c=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -405,35 +405,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nfvnD5LsaoFG3EAU56BgRO8QKLHre70VDeTQqzz4DsA=
+			eYbBU4pgckVUfT8km8LzOmjU/hgZM2Efm0vJ0mXhr0c=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kLkACBHjT4zzKSVjckjQsYkWFkM8/wwGNSBE5Y7OmMU=
+			aRIowZPKZJ7Gw1wIVYQ08vHM9oXTmVLUbfpde9SJEn8=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wHqwLa5EOpvcZsbvOh5gIZr03i1NpTE5mgg9/21oLtc=
+			hZOIsMEXfofGiHE20q3CSLALa0gBiWvgOq6orNgQICY=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2FMMEkhKQUdzzFn3jke259YH2MvutUbMkbqEJD/ValY=
+			jTXNFuciQ/FK7I9rN9DvmIm9xysvZypnLdxHwuKRUGg=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7P1K4EU2ekzLdkJBt2ZIlnCsuIMDNuZK4mPczCfzEAY=
+			0NuCeKR1jM2RoRA0EmB8O5dRkDndfTIie0s1zmaAMlU=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -447,14 +447,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7P1K4EU2ekzLdkJBt2ZIlnCsuIMDNuZK4mPczCfzEAY=
+			0NuCeKR1jM2RoRA0EmB8O5dRkDndfTIie0s1zmaAMlU=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8fum0DRdvnXfglTtxdHTN6eRLcn1MIyvdPFNECGXebU=
+			mIodGPzIdyFNsCIc0DEAc6dxhAvWPZpa2rlZcjqt/+E=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -468,7 +468,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			r+Ug+1pJ12YBroOfy+o3PFvbuGDzLq1Ec7U5NhYp9CM=
+			v+uFoDnjzwAp4evkHZwgs3GczoFHhTqvgmSH6IwwHTE=
 			</data>
 		</dict>
 		<key>Purchasely_Purchasely.bundle/PrivacyInfo.xcprivacy</key>
@@ -482,7 +482,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ilf0WoKCX+/jGjdE1zesRyPibcChqOLb4s6N/bS1tjg=
+			h/p01owki3jTxDX4gn6iwNi9L3q2M8LbfAn8D1DRkAg=
 			</data>
 		</dict>
 		<key>Purchasely_Purchasely.bundle/_CodeSignature/CodeRequirements</key>
@@ -760,7 +760,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ytTcaojlZqtCriUMBkYQKn91toSjzWqyGz8OVy5OAEs=
+			lE7neRLe4uQda4IJLsWHj4ihbceCN9F9GUGX6l+xC3A=
 			</data>
 		</dict>
 		<key>Purchasely_PurchaselyiOS.bundle/PLYProductViewController.nib</key>
@@ -781,7 +781,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tZOPXlI0OoyNnwdYY+wbnh4l21SriaSj0dRLpG20ZKE=
+			ZR5XvRtNdHhcWHt7mKmr1hotwH5ksnWw6MCwk4vp4WY=
 			</data>
 		</dict>
 		<key>Purchasely_PurchaselyiOS.bundle/_CodeSignature/CodeRequirements</key>

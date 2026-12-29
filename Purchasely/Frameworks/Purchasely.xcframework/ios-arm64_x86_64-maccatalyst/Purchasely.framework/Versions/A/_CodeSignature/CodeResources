@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/Info.plist</key>
 		<data>
-		hOctzVKdO7hwwMHRjAIz1K2WfP0=
+		GTilEAgIl7iWjx1YkrQI30o5ws4=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -22,21 +22,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xHdqf16CcJ4K3a505sLpXPn+r8nNnp51YLbuyKNSxSE=
+			ipYyFB7MaEbnX/+3bwfCNMfVFTCsf+cWHGj/Y39/zYg=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-macabi.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			J4I3TLlMQ1Uz3QN+mhCXQKWwANtZBmLuHdvPvSzkLEA=
+			FOkVnu4fNPI7BuoUR2W0MvNdU/uLSm9xJT1hQ50rbNY=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-macabi.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Bc+vVOdsy2Szr5S74PSLF1t0t7lQ5exuW0TLqrUjZC0=
+			RRcLQpGJqMR8Xxo8lG9Tkeb5tHKcX2uoWD13QdAmfQ4=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-macabi.swiftdoc</key>
@@ -50,35 +50,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Bc+vVOdsy2Szr5S74PSLF1t0t7lQ5exuW0TLqrUjZC0=
+			RRcLQpGJqMR8Xxo8lG9Tkeb5tHKcX2uoWD13QdAmfQ4=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/arm64-apple-ios-macabi.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ipVYD+YCvkiNUw/7y38Ya2Gn6OqVB2JocZc8m3HmDN0=
+			fARDeTZMMwbMvM+9eYhmX9AXE/Ec3fv/h6u/rXMPlEc=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-macabi.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xHdqf16CcJ4K3a505sLpXPn+r8nNnp51YLbuyKNSxSE=
+			ipYyFB7MaEbnX/+3bwfCNMfVFTCsf+cWHGj/Y39/zYg=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-macabi.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8/n1q5iIxMIzLixPVJnrTR+ysJ8KRsfFezc91Fpk1EA=
+			AHkrUU8W8LfY1bwszyhmkeV1X4mPxKcQ+uNP5q/c6a0=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-macabi.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jAlX+5f2mPvHViJ0722eGEDSxqemeHOubVxXlibhw8E=
+			nlB1PcTk6M6p7TVJHtZbgkL1hZeAUIFBg8p6VrfrhFI=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-macabi.swiftdoc</key>
@@ -92,14 +92,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jAlX+5f2mPvHViJ0722eGEDSxqemeHOubVxXlibhw8E=
+			nlB1PcTk6M6p7TVJHtZbgkL1hZeAUIFBg8p6VrfrhFI=
 			</data>
 		</dict>
 		<key>Modules/Purchasely.swiftmodule/x86_64-apple-ios-macabi.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cMNLzO7V3lIlBASMint00PsYA451aRkpRY10ocmx+QQ=
+			aOcKSJKSpukPBTeBRbTKrnmSgB+lEgWfh0v+JGRdzxk=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -113,25 +113,25 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			hELinZAeMjgnpujo3Pd3TBKZssk=
+			jARnkpY+W0FGhry6RV/oj94Wnvo=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"8442e29d901e323827a6e8e8dcf7774c1299b2c9"</string>
+			<string>cdhash H"8c046792963e5b414686bcba455fe88fde169efa"</string>
 		</dict>
 		<key>Purchasely_PurchaselyiOS.bundle</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			ctXKW6ELQ7v0Lacg2t8IV86u/Is=
+			SPOMtgziaBpIQAiUMBkKSx8Xvog=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"72d5ca5ba10b43bbf42da720dadf0857ceaefc8b"</string>
+			<string>cdhash H"48f38cb60ce2681a4840089430190a4b1f17be88"</string>
 		</dict>
 		<key>Resources/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pERm5AN98I74IgIlPg485F0Mo6pXBEgUBUp9xzfQUyw=
+			+ZaZJkHZRUwxDQwNzTmhmBF+fPkDLq8ZxkxsixMbWiM=
 			</data>
 		</dict>
 	</dict>
